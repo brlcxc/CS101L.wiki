@@ -6,5 +6,5 @@ You’ll need to use many types of loops for this assignment.  Some may be neste
 ![Output Image 2](https://github.com/brlcxc/CS101L/blob/main/Assignment_3/Screenshots/week3_output_2.PNG)
 
 [Source Code py File](https://github.com/brlcxc/CS101L/blob/main/Assignment_3/Source_code/lab_week_3_final.py)
-
-
+![Source Code Image 1](https://github.com/brlcxc/CS101L/blob/main/Assignment_3/Screenshots/week3_code_1.PNG)
+![Source Code Image 2](https://github.com/brlcxc/CS101L/blob/main/Assignment_3/Screenshots/week3_code_2.PNG)
