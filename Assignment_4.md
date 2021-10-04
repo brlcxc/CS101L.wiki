@@ -8,4 +8,4 @@ In this program you are going to simulate a slot machine in Pierson Hall.  The s
 
 ![Source Code Image 1](https://github.com/brlcxc/CS101L/blob/main/Assignment_4/Screenshots/week4_sourcecode_1.PNG)
 
-[Source Code Image 2](https://github.com/brlcxc/CS101L/blob/main/Assignment_4/Screenshots/week4_sourcecode_2.PNG)
+![Source Code Image 2](https://github.com/brlcxc/CS101L/blob/main/Assignment_4/Screenshots/week4_sourcecode_2.PNG)
