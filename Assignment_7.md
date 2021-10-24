@@ -9,4 +9,4 @@ This is the appearance of the output file when the minimum mpg is chosen as 20.
 [Source Code py File](https://github.com/brlcxc/CS101L/blob/main/Assignment_7/Source_code/Lab_week_7_Final.py)
 ![Source Code Image 1](https://github.com/brlcxc/CS101L/blob/main/Assignment_7/Screenshots/source_code1.PNG)
 ![Source Code Image 2](https://github.com/brlcxc/CS101L/blob/main/Assignment_7/Screenshots/source_code2.PNG)
-The program primarily consists of functions. car_info() is first called which returns the variable mpg_input. That variable is passed to file_input() which gets the input file. The output_file() function is called within this function as well as the function used to write the data.
+The program primarily consists of functions. car_info() is first called which returns the variable mpg_input. That variable is passed to file_input() which gets the input file. The output_file() function is called within this function as well as the function used to write the data. The mpg_input, row of the input file, and output file are all passed to the writing function.
