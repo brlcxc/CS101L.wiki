@@ -10,3 +10,4 @@ The user first chooses to display the scores. There are no current scores so n/a
 ![Source Code Image 1](https://github.com/brlcxc/CS101L/blob/main/Assignment_8/Screenshots/sourcecode_1.PNG)
 ![Source Code Image 2](https://github.com/brlcxc/CS101L/blob/main/Assignment_8/Screenshots/sourcecode_2.PNG)
 ![Source Code Image 3](https://github.com/brlcxc/CS101L/blob/main/Assignment_8/Screenshots/sourcecode_3.PNG)
+There's a function that includes all of the options for the user. That function activates another function depending on the user input. Values for the display scores all originate from the lists of the grades. Built in functions such as max and min are used on the lists. If nothing is in the lists an error is raised and n/a is put as the output.
